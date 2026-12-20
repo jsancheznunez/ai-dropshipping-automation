@@ -60,7 +60,7 @@ Each expert preloads the skills it uses (listed in its `skills:` frontmatter). T
 - **Ask the orchestrator** for anything broad or cross-functional:
   `Use the orchestrator to decide whether we should test a heated eye massager on TikTok Shop.`
   Or start a whole session as the orchestrator: `claude --agent orchestrator`.
-  Ready-made examples are in `docs/example-prompts.md`.
+  Ready-made examples are in `docs/example-prompts.md`; a step-by-step guide is in `docs/how-to-talk-to-your-experts.md`.
 - **Ask one expert directly** when the question is narrow: `@agent-trade-customs-advisor what duty would a List 3 kitchen gadget pay?` (or name the agent in plain language).
 - **Change the team** through the meta-agent: `Use the meta-agent to add a Marketplace (Amazon) specialist.` It updates the roster, routing, orchestrator and this file, then runs the validator.
 - **Use a skill directly** with `/<skill-name>`, e.g. `/unit-economics` or `/customs-and-landed-cost`.
@@ -87,6 +87,7 @@ Each expert preloads the skills it uses (listed in its `skills:` frontmatter). T
 | `docs/01…08-*.md` | Research by topic (products, suppliers, AI video, Meta, TikTok, Shopify, legal/tax/economics, agent architecture) |
 | `docs/research-notes/` | Raw cited research notes behind each doc |
 | `docs/expert-roster.md` | The expert panel: roles, job descriptions, skills, which agents use each skill, file mapping |
+| `docs/how-to-talk-to-your-experts.md` | How to ask one expert or the whole team a question |
 | `docs/example-prompts.md` | Example prompts that get several experts working together through the orchestrator |
 | `docs/operating-team.md` | Design for operating agents that run the store, with approval responsibilities |
 | `.claude/agents/` | Agent definitions (orchestrator, meta-agent, experts) |
