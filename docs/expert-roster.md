@@ -13,6 +13,7 @@ If you were consulting on this project, these are the experts you would want aro
 3. [Which agents use each skill](#3-which-agents-use-each-skill)
 4. [Skill set per agent](#4-skill-set-per-agent)
 5. [How to use this panel](#5-how-to-use-this-panel)
+6. [Implementation in this project](#6-implementation-in-this-project)
 
 ## 1. Expert roster
 
@@ -22,7 +23,7 @@ If you were consulting on this project, these are the experts you would want aro
 | Code | Expert | One-line job description | Main research |
 |---|---|---|---|
 | **STR** | E-commerce Strategy Advisor | Judges whether the business model works in the 2026 US market and gives go/no-go calls on niches, channels and scale-up timing. | [README](README.md), [07 §8](07-legal-tax-and-unit-economics.md#8-unit-economics-model-and-pricing-rules) |
-| **PM** | Engagement Manager | Runs the engagement: turns your questions into tasks for the other experts, tracks deadlines and merges their advice into one recommendation. | [08 §3](08-ai-agent-architecture.md) |
+| **PM** | Engagement Manager | Plans and tracks the engagement: workplan, milestones, risks, decision log and status reports, so the project moves from research to launch on schedule. | [08 §3, §8](08-ai-agent-architecture.md), [README](README.md) |
 
 ### Product & profit
 
@@ -105,7 +106,7 @@ Each skill has an ID, a short description of what it covers, and the research it
 | B7 | Budgeting and cash planning | Test budgets, daily caps, cash buffer for reserves up to 120 days | ECO | [07 §7–8](07-legal-tax-and-unit-economics.md) |
 | B8 | Payments and chargeback risk | Reserves, payout holds, chargebacks under 0.5% (card thresholds ~1.5%) | PAY | [07 §7](07-legal-tax-and-unit-economics.md#7-payments-reserves-and-chargeback-thresholds) |
 | B9 | Tax and accounting | Entity setup, sales-tax nexus, Shopify Tax, bookkeeping, Form 5472 | TAX | [07 §1–2](07-legal-tax-and-unit-economics.md) |
-| B10 | Project and stakeholder management | Turning questions into tasks, deadlines, combining advice, decision logs | PM | [08 §3](08-ai-agent-architecture.md) |
+| B10 | Project and stakeholder management | Workplans, milestones, dependencies, risk and decision logs, status reports | PM | [08 §3](08-ai-agent-architecture.md) |
 
 ### Legal & compliance
 
@@ -238,8 +239,92 @@ The same mapping, read the other way: what each agent needs to be good at. **Bol
 
 ## 5. How to use this panel
 
-- **Ask through the Engagement Manager (PM).** PM routes each question to the right experts and combines their answers, so you get one recommendation with the disagreements spelled out.
+- **Ask through the orchestrator.** The `orchestrator` agent routes each question to the right experts, has them work together and returns one combined answer with disagreements spelled out. See [CLAUDE.md](../CLAUDE.md).
 - **Give each agent its research.** Load the docs in the "Main research" column into the agent's context. The canonical sections are [07](07-legal-tax-and-unit-economics.md) for tariffs, payments and unit economics; [04 §4](04-meta-ads-facebook-instagram.md#4-kill-and-scale-decision-rules) for kill/scale rules; and [03 §5](03-ai-video-creation.md#5-ai-labels-ftc-and-likeness-rules) for AI disclosure.
 - **Pair experts that check each other.** Creative ideas (CRS, VID, CPY, CRT) go past POL and LAW. Spend plans (MET, TTK) go past ECO and PAY. Automation designs (ARC, INT) go past GOV.
 - **Keep advice dated.** Tariffs, platform fees and ad features change every few months; agents should state the date of the facts they use. The README lists the [dates to re-check](README.md).
 - **Advisors advise; you decide.** None of these agents should create accounts, spend money or publish without your approval. The approval rules are in [operating-team.md §5](operating-team.md#5-human-approval-responsibilities) and [08 §4](08-ai-agent-architecture.md).
+
+## 6. Implementation in this project
+
+Every expert is a Claude Code project subagent, and every skill is a project skill that the agents preload through their `skills:` frontmatter, following §3–4 above. Two more agents run the panel: `orchestrator` (routes any question to the right experts and returns one combined answer) and `meta-agent` (creates and improves agents and skills). How to use the team is in [CLAUDE.md](../CLAUDE.md).
+
+### Agents
+| Code | Expert | File | Agent name |
+|---|---|---|---|
+| STR | E-commerce Strategy Advisor | `.claude/agents/ecommerce-strategy-advisor.md` | `ecommerce-strategy-advisor` |
+| PM | Engagement Manager | `.claude/agents/engagement-manager.md` | `engagement-manager` |
+| PRD | Product Research Analyst | `.claude/agents/product-research-analyst.md` | `product-research-analyst` |
+| ECO | Unit Economics & Pricing Analyst | `.claude/agents/unit-economics-analyst.md` | `unit-economics-analyst` |
+| SRC | Sourcing & Supplier Specialist | `.claude/agents/sourcing-specialist.md` | `sourcing-specialist` |
+| TRD | International Trade & Customs Advisor | `.claude/agents/trade-customs-advisor.md` | `trade-customs-advisor` |
+| LOG | Logistics & Fulfillment Advisor | `.claude/agents/logistics-fulfillment-advisor.md` | `logistics-fulfillment-advisor` |
+| SHP | Shopify Store Architect | `.claude/agents/shopify-store-architect.md` | `shopify-store-architect` |
+| CRO | Conversion Optimization Specialist | `.claude/agents/conversion-optimization-specialist.md` | `conversion-optimization-specialist` |
+| CPY | Brand & Direct-Response Copywriter | `.claude/agents/brand-copywriter.md` | `brand-copywriter` |
+| CRS | Creative Strategist | `.claude/agents/creative-strategist.md` | `creative-strategist` |
+| VID | AI Video Production Specialist | `.claude/agents/ai-video-producer.md` | `ai-video-producer` |
+| MET | Meta Ads Specialist | `.claude/agents/meta-ads-specialist.md` | `meta-ads-specialist` |
+| TTK | TikTok Ads & Shop Specialist | `.claude/agents/tiktok-specialist.md` | `tiktok-specialist` |
+| CRT | Creator & Influencer Partnerships Specialist | `.claude/agents/creator-partnerships-specialist.md` | `creator-partnerships-specialist` |
+| RET | Email & SMS Retention Specialist | `.claude/agents/retention-marketing-specialist.md` | `retention-marketing-specialist` |
+| ANA | Analytics & Attribution Specialist | `.claude/agents/analytics-attribution-specialist.md` | `analytics-attribution-specialist` |
+| CX | Customer Experience & Support Advisor | `.claude/agents/customer-experience-advisor.md` | `customer-experience-advisor` |
+| PAY | Payments & Risk Advisor | `.claude/agents/payments-risk-advisor.md` | `payments-risk-advisor` |
+| LAW | E-commerce Legal & Regulatory Advisor | `.claude/agents/legal-regulatory-advisor.md` | `legal-regulatory-advisor` |
+| POL | Ad Policy & AI-Disclosure Specialist | `.claude/agents/ad-policy-compliance-specialist.md` | `ad-policy-compliance-specialist` |
+| TAX | Tax & Accounting Advisor | `.claude/agents/tax-accounting-advisor.md` | `tax-accounting-advisor` |
+| ARC | AI Agent Architect | `.claude/agents/ai-agent-architect.md` | `ai-agent-architect` |
+| INT | Automation & Integrations Engineer | `.claude/agents/integrations-engineer.md` | `integrations-engineer` |
+| GOV | AI Governance & Security Advisor | `.claude/agents/ai-governance-advisor.md` | `ai-governance-advisor` |
+| — | Orchestrator | `.claude/agents/orchestrator.md` | `orchestrator` |
+| — | Meta agent | `.claude/agents/meta-agent.md` | `meta-agent` |
+
+### Skills
+| ID | Skill | Folder in `.claude/skills/` |
+|---|---|---|
+| B1 | Unit economics modelling | `unit-economics` |
+| B2 | Pricing and offer design | `pricing-and-offers` |
+| B3 | Market and niche strategy | `market-and-niche-strategy` |
+| B4 | Product evaluation and scoring | `product-evaluation-scoring` |
+| B5 | Supplier vetting and negotiation | `supplier-vetting` |
+| B6 | Customs, tariffs and landed cost | `customs-and-landed-cost` |
+| B7 | Budgeting and cash planning | `budget-and-cash-planning` |
+| B8 | Payments and chargeback risk | `payments-and-chargeback-risk` |
+| B9 | Tax and accounting | `tax-and-accounting` |
+| B10 | Project and stakeholder management | `engagement-management` |
+| L1 | Consumer protection law (FTC) | `ftc-consumer-protection` |
+| L2 | Product safety and IP | `product-safety-and-ip` |
+| L3 | Privacy and marketing consent | `privacy-and-marketing-consent` |
+| L4 | Ad platform policies | `ad-platform-policies` |
+| L5 | AI disclosure and likeness rights | `ai-disclosure-and-likeness` |
+| M1 | Consumer insight and angle finding | `consumer-insight-angles` |
+| M2 | Direct-response copywriting | `direct-response-copywriting` |
+| M3 | Creative testing and fatigue | `creative-testing` |
+| M4 | AI video and image generation | `ai-video-generation` |
+| M5 | Video editing and platform specs | `video-editing-and-specs` |
+| M6 | Meta media buying | `meta-media-buying` |
+| M7 | TikTok ads and TikTok Shop | `tiktok-ads-and-shop` |
+| M8 | Creator and affiliate management | `creator-affiliate-management` |
+| M9 | Conversion rate optimization | `conversion-optimization` |
+| M10 | Email and SMS retention | `email-sms-retention` |
+| M11 | Brand and voice | `brand-voice` |
+| T1 | Demand research and data scraping | `demand-research` |
+| T2 | Shopify platform and Admin API | `shopify-platform` |
+| T3 | Ad platform APIs and MCP servers | `ad-platform-apis-mcp` |
+| T4 | Supplier APIs | `supplier-apis` |
+| T5 | Tracking and attribution | `tracking-and-attribution` |
+| T6 | Data modelling and KPI reporting | `kpi-reporting` |
+| T7 | Multi-agent system design | `multi-agent-design` |
+| T8 | AI safety, security and guardrails | `ai-guardrails-security` |
+| T9 | Platform terms of service | `platform-terms-of-service` |
+| O1 | Order fulfillment and shipping standards | `fulfillment-and-shipping` |
+| O2 | Customer support and returns | `customer-support` |
+| O3 | Dispute and chargeback handling | `chargeback-disputes` |
+| O4 | Store policies and customer terms | `store-policies` |
+| — | Expert routing (orchestrator) | `expert-routing` |
+| — | Panel synthesis (orchestrator) | `panel-synthesis` |
+| — | Agent authoring (meta-agent) | `agent-authoring` |
+| — | Skill authoring (meta-agent) | `skill-authoring` |
+
+Check the wiring with `python3 .claude/skills/agent-authoring/scripts/validate_team.py`.
