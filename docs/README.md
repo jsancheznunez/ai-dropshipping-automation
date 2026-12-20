@@ -34,6 +34,7 @@ The business is viable in December 2026, but on tighter economics than the drops
 | [07-legal-tax-and-unit-economics.md](07-legal-tax-and-unit-economics.md) | Entity setup, sales tax, **tariffs and de minimis (canonical)**, FTC rules, product safety, privacy, **payments thresholds (canonical)**, **unit economics model (canonical)** | Orchestrator / Finance & Compliance Agent |
 | [08-ai-agent-architecture.md](08-ai-agent-architecture.md) | Six roles, integrations per function, orchestrator-worker design, guardrails and approval gates, data model, lessons, ToS limits | Orchestrator (and system builders) |
 | [expert-roster.md](expert-roster.md) | Advisory panel: 25 experts with one-line job descriptions, 39 skills and which agents use each skill | Consultant / project owner |
+| [example-prompts.md](example-prompts.md) | Example prompts that get several experts working together through the orchestrator | Consultant / project owner |
 | [operating-team.md](operating-team.md) | 18 operating agents in 7 pods, skills matrix, collaboration and handoffs, human approval responsibilities | Orchestrator (and the human owner) |
 
 ## Suggested end-to-end workflow
