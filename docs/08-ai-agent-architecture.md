@@ -21,7 +21,7 @@
 
 ## 1. The six agent roles
 
-> **Update (Dec 2026):** these six roles now act as *pods* that are split among 18 specialized experts. See [expert-roster.md](expert-roster.md) for the roster, the skills matrix, collaboration and human approvals. The tool gates and guardrails below still apply to every expert.
+> **Update (Dec 2026):** these six roles now act as *pods* that are split among 18 specialized experts. See [operating-team.md](operating-team.md) for the roster, the skills matrix, collaboration and human approvals. The tool gates and guardrails below still apply to every expert.
 
 | # | Agent | Mission | Primary docs | Write tools (scoped) | Never allowed |
 |---|---|---|---|---|---|

@@ -3,4 +3,4 @@ An AI-powered dropshipping business using a roster of specialized synthetic empl
 
 ## Documentation
 
-Research and knowledge base for the agent team, as of Dec 2026: see [docs/README.md](docs/README.md). The agent team is defined in [docs/expert-roster.md](docs/expert-roster.md). It covers product research, suppliers, AI video, Meta and TikTok ads, Shopify, legal/tax/unit economics, and agent architecture.
+Research and knowledge base for the agent team, as of Dec 2026: see [docs/README.md](docs/README.md). The expert advisory panel is in [docs/expert-roster.md](docs/expert-roster.md), and the agents that run the store are in [docs/operating-team.md](docs/operating-team.md). It covers product research, suppliers, AI video, Meta and TikTok ads, Shopify, legal/tax/unit economics, and agent architecture.
