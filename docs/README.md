@@ -1,6 +1,6 @@
 # AI dropshipping knowledge base for six agents
 
-**Purpose.** This folder is the shared context and knowledge base for a team of **six specialized AI agents ("synthetic employees")** that will be built next to run an AI-powered dropshipping business selling to US customers: finding products with proven demand, vetting suppliers, producing promotional videos with AI, running ads on Facebook, Instagram and TikTok, and selling through a Shopify store. Each topic file is written for an agent to act on — checklists, thresholds, formulas, decision rules and tool/API comparisons — with inline sources. Research is dated **2026-12-19**.
+**Purpose.** This folder is the shared context and knowledge base for a team of **specialized AI experts ("synthetic employees")** — see the [expert roster](expert-roster.md) for the 18 roles, their skills and the decisions reserved for the human owner that will be built next to run an AI-powered dropshipping business selling to US customers: finding products with proven demand, vetting suppliers, producing promotional videos with AI, running ads on Facebook, Instagram and TikTok, and selling through a Shopify store. Each topic file is written for an agent to act on — checklists, thresholds, formulas, decision rules and tool/API comparisons — with inline sources. Research is dated **2026-12-19**.
 
 ## Executive summary
 
@@ -33,6 +33,7 @@ The business is viable in December 2026, but on tighter economics than the drops
 | [06-shopify-store.md](06-shopify-store.md) | Plans and fees, store/theme/PDP, apps, CRO benchmarks, required policies, Admin API and agentic commerce, Klaviyo flows, WISMO | Shopify Store Ops Agent |
 | [07-legal-tax-and-unit-economics.md](07-legal-tax-and-unit-economics.md) | Entity setup, sales tax, **tariffs and de minimis (canonical)**, FTC rules, product safety, privacy, **payments thresholds (canonical)**, **unit economics model (canonical)** | Orchestrator / Finance & Compliance Agent |
 | [08-ai-agent-architecture.md](08-ai-agent-architecture.md) | Six roles, integrations per function, orchestrator-worker design, guardrails and approval gates, data model, lessons, ToS limits | Orchestrator (and system builders) |
+| [expert-roster.md](expert-roster.md) | 18-expert roster in 7 pods, skills by category, skills matrix, collaboration and handoffs, human approval responsibilities | Orchestrator (and the human owner) |
 
 ## Suggested end-to-end workflow
 

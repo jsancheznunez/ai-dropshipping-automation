@@ -21,6 +21,8 @@
 
 ## 1. The six agent roles
 
+> **Update (Dec 2026):** these six roles now act as *pods* that are split among 18 specialized experts. See [expert-roster.md](expert-roster.md) for the roster, the skills matrix, collaboration and human approvals. The tool gates and guardrails below still apply to every expert.
+
 | # | Agent | Mission | Primary docs | Write tools (scoped) | Never allowed |
 |---|---|---|---|---|---|
 | 1 | **Product Research** | Discover, cluster, score candidates; hand off to Supplier | [01](01-product-research.md) | `product_candidates` table only | Any platform write; spending |
