@@ -156,7 +156,7 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 **Remaining 5 live descriptions replaced on 27 December 2026, with the owner's approval:** unsupported claims (vet-recommended, pain-free, hypoallergenic, will not fade) removed.
 
 **Found in the product photos:**
-- The 5-pack "combs" are mat cutters with a recessed blade, not combs. The description now says so with a safety note, but the title "Pet Detangling Combs, 5-Pack" (suggested in this audit) is misleading. Suggested: "Pet Mat Cutters, 5-Pack". The product is also in the Grooming collection on the home page.
-- The door sign has a printed typo: "Don't let the them out". Recommend unpublishing.
+- The 5-pack "combs" are mat cutters with a recessed blade, not combs. The description now says so with a safety note, but the title "Pet Detangling Combs, 5-Pack" (suggested in this audit) is misleading. Renamed "Pet Mat Cutters, 5-Pack" on 27 December 2026 with the owner's approval. The product is also in the Grooming collection on the home page.
+- The door sign has a printed typo: "Don't let the them out". Set to draft on 27 December 2026 with the owner's approval, leaving 7 products live.
 
 **Not changed:** prices, search titles and descriptions, and policies.
