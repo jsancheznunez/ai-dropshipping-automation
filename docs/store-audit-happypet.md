@@ -195,3 +195,5 @@ Source: owner's Zendrop account (US shipping estimates) and Amazon search. Contr
 - Zendrop Pro ($39/month) is on a free trial until 3 January 2027.
 
 **Unpublished on 27 December 2026, with the owner's approval:** mat cutters, DakPets rake and bowl cleaner (set to draft). Four products remain live: de-shedding tool, de-shedding brush, scratch board, pet bed. All four ship from China.
+
+**Prices lowered on 27 December 2026, with the owner's approval:** de-shedding tool $23.78 to $19.99; brush M $27.60 to $22.99; brush L $28.20 to $24.99. Compare-at prices cleared on both, so no unearned discount shows. Left before ads and returns: $11.44, $13.23 and $14.99.
