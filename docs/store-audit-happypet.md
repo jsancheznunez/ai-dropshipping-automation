@@ -162,3 +162,13 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 **Photo section published on 27 December 2026, with the owner's approval:** a scrolling photo strip, "Made for homes with pets" (`sections/photo-strip.liquid`), on every product page, using the store's own product photos. The reference page's "Trusted in 25,000+" wording was not used, because the store has no orders to support it. Replace it with a true customer count once there is one.
 
 **Not changed:** prices, search titles and descriptions, and policies.
+
+## 8. Candidate reviewed: Outdoor Tactical Vest (Zendrop 2943021), 27 December 2026
+
+**Verdict: reject.** Zendrop page: product $8.40 + average US shipping $14.18 = **$22.58** delivered, average shipping time 8 days, plus processing time (not shown without login).
+
+- The photos show the **AUROTH** brand on the chest patch, buckle and strap. AUROTH sells its tactical harnesses on Amazon for $22.49 to $29.99, rated 4.6 from 61,327 ratings (Amazon search, 27 December 2026).
+- At $27.99, about $4.30 is left after card fees (2.9% + $0.30), before ads and returns. The 3x pricing rule needs about $68; a 40% margin before ads needs about $40.
+- The listing says "Crafted in Ukraine" and also "Cross Border"; origin not verified.
+
+**Wider finding:** Zendrop lists shipping separately from product cost, so the costs recorded in Shopify (section 7) probably exclude shipping. Check each live product's "Avg shipping cost" before setting prices.
