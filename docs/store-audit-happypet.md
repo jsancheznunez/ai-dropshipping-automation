@@ -193,3 +193,5 @@ Source: owner's Zendrop account (US shipping estimates) and Amazon search. Contr
 - Zendrop doesn't accept returns at its warehouse. Returns must go to the owner's own address, or be refunded without return.
 - Processing 1 to 3 business days (up to 5 in peak). China to US 10 to 15 days in one Zendrop article; 8 days average in the account. US suppliers 3 to 5 business days. The shipping policy uses these.
 - Zendrop Pro ($39/month) is on a free trial until 3 January 2027.
+
+**Unpublished on 27 December 2026, with the owner's approval:** mat cutters, DakPets rake and bowl cleaner (set to draft). Four products remain live: de-shedding tool, de-shedding brush, scratch board, pet bed. All four ship from China.
