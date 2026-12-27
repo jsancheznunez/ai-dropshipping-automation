@@ -1,6 +1,6 @@
 # HappyPet store policies: drafts for review
 
-**Status:** drafts, not published. Written 27 December 2026. Have a US attorney check the wording.
+**Status (27 December 2026):** refund policy and terms are live as store pages (`/pages/refund-policy`, `/pages/terms-of-service`) and linked in the footer, at the owner's request. The live terms leave out the business address and the shipping policy reference. The shipping policy is a hidden page until its blanks are filled in. None are set in Shopify's Policies settings yet, because this connection can't edit them; checkout uses those settings. Have a US attorney check the wording.
 
 **Still blank:** `[PROCESSING DAYS]`, `[DELIVERY DAYS]` and `[BUSINESS ADDRESS]`.
 
