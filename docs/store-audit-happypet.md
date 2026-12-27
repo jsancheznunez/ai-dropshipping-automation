@@ -151,4 +151,6 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 
 **Known issue:** the sticky cart bar was set to appear after scrolling, but it never appears. `assets/secondary.js` and `assets/constants.js` in the Zendrop theme both declare `ON_CHANGE_DEBOUNCE_TIMER`, so `secondary.js` does not run (a fault that was there before these changes). The original "always" setting was restored and published on 27 December 2026.
 
-**Not changed:** product titles, descriptions, prices and status; policies.
+**Products updated on 27 December 2026, with the owner's approval:** 8 products renamed (section on new titles) with their web addresses unchanged; new descriptions on the de-shedding tool, scratch board and pet bed. Three products set to draft, so shoppers can't see them: "Dog and Cat Pet Grooming Comb", the dual leash and the Truelove comb. The leash's new title and description were not applied, because it is now a draft. The original titles and descriptions of all 11 are in `docs/research-notes/happypet-original-listings-2026-12-27.json`.
+
+**Not changed:** prices, search titles and descriptions, and policies.
