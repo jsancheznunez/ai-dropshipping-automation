@@ -1,0 +1,123 @@
+# HappyPet store audit: thehappypetmarket.com
+
+**Date:** 27 December 2026. **Basis:** public storefront only (home, catalog, cart, contact, policies, all 11 product pages). Shopify admin was not reachable, so sales, traffic, supplier costs, stock and shipping settings are **not** covered. Nothing on the store has been changed.
+
+**Verdict: do not send paid traffic yet.** The store has false trust signals, missing policies, and at least four products priced far above identical or similar items elsewhere.
+
+## 1. Fix before anything else
+
+| # | Problem (seen on the live store) | Why it matters | Fix |
+|---|---|---|---|
+| 1 | All 11 products show the same "★★★★★ (126 Reviews)" | It is fixed theme text, not reviews. The FTC fake-review rule allows up to about $53k per violation ([07](07-legal-tax-and-unit-economics.md)) | Remove; add a review app once there are real buyers |
+| 2 | All 11 say "HOT PRODUCT \| LOW STOCK" | False scarcity unless stock really is low | Remove |
+| 3 | Refund, shipping and terms pages return 404; only privacy exists | Home page promises "Money back guarantee" with no terms behind it; hurts trust and Meta ad review | Publish all three; link them in the footer |
+| 4 | No delivery time anywhere, only "Free Worldwide Shipping" | Slow or unclear delivery is a leading reason carts are abandoned; shipping promises need a real basis | Show the supplier's real delivery window by the Add to Cart button |
+| 5 | Contact page is only a form | No email or business address | Add both |
+| 6 | "Dog and Cat Pet Grooming Comb": looks like a FURminator-style tool with the logo area blanked out in the photos and on the packaging | Possible counterfeit or trademark problem | Unpublish until the supplier proves it is legitimate |
+| 7 | DakPets and Truelove are other companies' brands | Resale rights and photo use not verified | Get supplier authorization or remove |
+| 8 | DakPets page says "Recommended by vets", "pain-free", "rigorously tested" | Claims need evidence | Remove (copy below) |
+
+## 2. Prices compared with the market
+
+Market prices are from search results on 27 December 2026; check them again before repricing.
+
+| Product | HappyPet | Seen elsewhere |
+|---|---|---|
+| Truelove bamboo comb | $40.51 | $8.00 plus shipping (truelove-us.com, similar model); $17.19 (mypetgarden.com, 31-pin) |
+| Dual retractable leash | $84.47 | $19.89 (Walmart, similar, rated to 50 lb rather than 110 lb) |
+| Dog nail scratch board | $91.09 | $19.99 (Chewy), $21.99 (Walmart), $29.99 (Amazon), similar items |
+| DakPets rake | $54.89 | A similar 3-in-1 tool is $17.09 to $19.79 (Walmart); exact item not priced |
+
+The bowl cleaner ($80.70 for 10 fl oz), door sign ($62.33) and 5-pack of combs ($43.96) also look high, but were not compared.
+
+**Rule:** price at 3× landed cost or more, with at least 40% margin before ads. If that price is well above the market, drop the product; do not just cut the price. This needs the supplier costs.
+
+## 3. Conversion and design problems
+
+- **Placeholder text:** footer heading is "Brand name"; all three home-page benefits repeat "amazing products at amazing products".
+- **Three store names:** HappyPet, "Pawsome Pet Store" (product pages), The Happy Pet Market (domain). Use one.
+- **"SAVE 0%" badge** on every product. Hide it when there is no genuine earlier price.
+- **"View all" on the home page** links back to the home page. Point it to `/collections/all`.
+- **No usable collections:** only the default "Home page" collection, with 1 product.
+- **Supplier-feed titles** up to about 180 characters; options named "n/a"; a dog bed called "Trendy 2020"; raw brackets and quotes in two descriptions.
+- **Wrong details:** the scratch board is described as a handheld tool with a "comfortable grip"; the leash page has empty "Package includes" and "Shipping Information" headings; the de-shedding brush text says small and large, but the options are M and L.
+- **Internal supplier code** shows as the brand on 2 products (in the data Google reads).
+- **"Made by animal lovers" / "We create"** is untrue for resold goods. Say "chosen by".
+- **"HappyPet vs Others" table** gives competitors a cross on everything with no evidence. Remove.
+- **"Comprehensive warranty"** has no terms. Replace with the real return policy.
+- **Home page SEO:** title is only "HappyPet" and there is no meta description.
+- **Tracking:** no Meta or TikTok pixel found in the public code. Confirm in admin before any ads.
+
+## 4. Focus
+
+The catalog mixes grooming, a bed, a sign, a leash and a cleaner. Lead with **grooming and shedding**: 7 of the 11 products already fit. Candidates to lead, subject to cost and a sample: the **Pet Grooming Comb** ($23.78, clear use, own-brand photos) and the **scratch board** (easy to demonstrate on video, but only at a market price).
+
+## 5. Copy ready to apply
+
+Uses only facts already in the listings. Check against a sample. Keep existing URLs, or add redirects if they change.
+
+### Titles
+
+| Current | New |
+|---|---|
+| Pet Grooming Comb | Undercoat De-Shedding Tool for Dogs & Cats |
+| Pet Grooming Tool - De-shedding Brush for Dogs | De-Shedding Brush with Easy-Grip Handle |
+| Wooden Nail Grinder for Dogs… | Dog Nail Scratch Board with Treat Box |
+| Dual Pet Leash Retractable… | Dual Retractable Leash for Two Dogs, 10 ft |
+| Trendy 2020 Pet Dog Bed… | Reversible Cushioned Pet Bed |
+| 5 Pcs Knotting Comb… | Pet Detangling Combs, 5-Pack |
+| Pet Bowls Cleaner Mousse… | Foaming Pet Bowl Cleaner, 10 fl oz |
+| PET INSIDE Dont Let The Them Out… | "Pet Inside" Acrylic Door Sign |
+| DakPets All-In-One… (if authorized) | DakPets Undercoat Rake & Dematting Comb |
+| Truelove… (if authorized) | Truelove Bamboo-Handle Pet Comb |
+
+### Descriptions
+
+**Undercoat De-Shedding Tool**
+> Less loose fur on the sofa. The fine, serrated metal edge lifts out loose undercoat as you brush.
+> - Suitable for dogs and cats, plus rabbits and horses
+> - 120 mm (4.7 in) brush length
+> - Light at 94.5 g (3.3 oz)
+>
+> Use short, light strokes in the direction of the coat. Avoid broken or irritated skin.
+
+**Dog Nail Scratch Board**
+> For dogs that hate nail clippers. Your dog scratches the rough surface and files their own front nails, while treats in the sliding box keep them interested.
+> - Paulownia wood board, 13.8 × 9.8 × 1.2 in
+> - Built-in treat box with sliding cover
+>
+> Start with short, supervised sessions and stop if the pads look sore.
+
+**Dual Retractable Leash**
+> Walk two dogs with one handle. The 360° swivel helps keep the leads from tangling.
+> - Two leads, each extending up to 10 ft
+> - Push-button lock and release
+> - Reflective nylon
+>
+> Confirm the "110 lb per dog" rating with the supplier before publishing it.
+
+**Reversible Pet Bed**
+> A soft, padded bed with raised sides and two usable faces.
+> - Small: 24 × 18 × 5.5 in. Large: 31.5 × 23.6 × 7 in
+> - Blue grey, pink, green or grey, each with white
+
+### Home page
+
+- **Headline:** Less shedding. Easier grooming.
+- **Subhead:** Simple grooming tools for dogs and cats, chosen by people who live with the fur.
+- **Button:** Shop grooming tools
+- **Benefits:** "Free US shipping: [X–Y] days" · "[30]-day returns" · "Real help: [email]". Fill in only what is true.
+- **SEO title:** Dog & Cat Grooming Tools | HappyPet
+- **Meta description:** De-shedding tools, brushes and combs that make grooming dogs and cats easier at home. Free shipping on every order.
+- **Footer heading:** HappyPet
+
+## 6. Order of work
+
+1. Remove the fake reviews, "LOW STOCK" and "SAVE 0%"; unpublish the FURminator-style tool.
+2. Publish refund, shipping and terms pages, contact details and delivery times.
+3. Apply the new copy; fix the footer, "View all" and collections.
+4. Enter supplier costs, then reprice or drop products.
+5. Order samples of the lead products, shoot real photos and video, and place a test order.
+6. Set up tracking and a review app, then start a small ad test.
+
+Needed from the owner: supplier costs, real delivery times, return window, support email, business address. Have a licensed US attorney check the final policies.
