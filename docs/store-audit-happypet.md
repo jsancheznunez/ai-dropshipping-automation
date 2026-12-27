@@ -203,3 +203,20 @@ Source: owner's Zendrop account (US shipping estimates) and Amazon search. Contr
 **Renamed to "The Happy Pet Market" on 27 December 2026, at the owner's request:** footer heading, home page section, Terms page, and the vendor field on 10 products (4 live, 6 hidden). The owner must change Shopify's store name setting (header, page titles, checkout) and check the privacy policy. The de-shedding tool's "Black" option now uses the photo with the dog.
 
 **Rename confirmed on 27 December 2026:** the owner changed the store name setting. Checked 14 pages including the cart and privacy policy: no "HappyPet" left. Checkout not checked. Still open: the old email in General settings and the privacy policy.
+
+## 10. New product search in Zendrop (27 December 2026)
+
+Costs, shipping and delivery are live Zendrop quotes to the US [sourced]. Market prices are live Amazon search results [sourced]. Suggested prices are a judgement [heuristic]. "Left" is price minus product, shipping and card fee (2.9% + $0.30), before ads and returns. The shipping quote is one figure per product; heavier sizes may cost more.
+
+**No candidate passes the full test for its own ads.** All the workable ones cost under $25 to buy, ship only from China (Gate 0 asks for a US-warehouse option under $25), and sell for 2.2x to 2.4x delivered cost (rule: 3x). They are add-ons for the grooming bundle, not lead products. Meta and TikTok demand was not checked, so no 100-point score is given.
+
+| Product (Zendrop ID) | Delivered cost | Amazon | Suggested price | Left | Decision |
+|---|---|---|---|---|---|
+| Pocket pet hair remover (2005402) | $7.90 | About $10 to $24 for reusable removers | $16.99 | $8.30 (49%) | Add as a bundle item |
+| Hooded fleece robe, small pets, S to XL (2019448) | $9.45 | About $14 to $26 for drying robes (not the same item) | $22.99 | $12.57 (55%) | Add after a sample; supplier gives no size chart |
+| Snuffle mat and slow bowl (2758226) | $10.41 | $12 to $34 for snuffle mats | $24.99 | $13.56 (54%) | Hold: DogLemi brand and logo on photos |
+| Microfiber drying coat (2018469) | $10.88 XS to $15.64 XL | $14 to $26 | $24.99 | $13.09 XS to $8.33 XL | Hold: L and XL fall under 40% |
+
+**Rejected:** ChomChom-style roller 2076934 ($11.60 delivered; unbranded rollers sell for $9 to $17, and the look is close to a known brand); three-piece remover 1970370 ($15.99); hair glove 3115132 ($5.98, sold from $6); lick mat 2922751 ($12.98, sold from $5); cat corner brush 2074862 ($7.03, two-packs sold for $8 to $9); paw cleaner 1603576 (US stock, 2 days, but $13.68 and sold for $8 to $15); large snuffle mats 2756592 and 2777835 (21% margin); car seat cover 1956276 ($54.28 delivered); steam brushes (battery, no FCC/UL papers seen); anything from "Amazon Products".
+
+**Possible three-piece set:** tool, brush M and pocket remover at $49.99 (separately $59.97) leaves $23.88, against $19.15 for the current pair. Nothing has been imported.
