@@ -213,10 +213,12 @@ Costs, shipping and delivery are live Zendrop quotes to the US [sourced]. Market
 | Product (Zendrop ID) | Delivered cost | Amazon | Suggested price | Left | Decision |
 |---|---|---|---|---|---|
 | Pocket pet hair remover (2005402) | $7.90 | About $10 to $24 for reusable removers | $16.99 | $8.30 (49%) | Add as a bundle item |
-| Hooded fleece robe, small pets, S to XL (2019448) | $9.45 | About $14 to $26 for drying robes (not the same item) | $22.99 | $12.57 (55%) | Add after a sample; supplier gives no size chart |
+| Hooded fleece robe, small pets, S to XL (2019448) | $9.45 | About $14 to $26 for drying robes (not the same item) | $22.99 | $12.57 (55%) | Add after a sample; size chart is in the supplier photos (small pets only) |
 | Snuffle mat and slow bowl (2758226) | $10.41 | $12 to $34 for snuffle mats | $24.99 | $13.56 (54%) | Hold: DogLemi brand and logo on photos |
 | Microfiber drying coat (2018469) | $10.88 XS to $15.64 XL | $14 to $26 | $24.99 | $13.09 XS to $8.33 XL | Hold: L and XL fall under 40% |
 
 **Rejected:** ChomChom-style roller 2076934 ($11.60 delivered; unbranded rollers sell for $9 to $17, and the look is close to a known brand); three-piece remover 1970370 ($15.99); hair glove 3115132 ($5.98, sold from $6); lick mat 2922751 ($12.98, sold from $5); cat corner brush 2074862 ($7.03, two-packs sold for $8 to $9); paw cleaner 1603576 (US stock, 2 days, but $13.68 and sold for $8 to $15); large snuffle mats 2756592 and 2777835 (21% margin); car seat cover 1956276 ($54.28 delivered); steam brushes (battery, no FCC/UL papers seen); anything from "Amazon Products".
 
-**Possible three-piece set:** tool, brush M and pocket remover at $49.99 (separately $59.97) leaves $23.88, against $19.15 for the current pair. Nothing has been imported.
+**Possible three-piece set:** tool, brush M and pocket remover at $49.99 (separately $59.97) leaves $23.88, against $19.15 for the current pair.
+
+**Hooded robe imported on 27 December 2026, at the owner's request:** `gid://shopify/Product/15635125698838`, Zendrop import 71154206, "Hooded Fleece Robe for Small Pets", $22.99 for all 20 variants, no compare-at price. Zendrop created it as active at $29.67 to $31.09, so it was set to draft within minutes and rewritten: new title and description, size guide from the supplier's chart, plain color names ("Army Green" shown as "Olive"), 9 photos after removing 20 duplicates and the size chart image. It waits as a draft for the owner's approval to publish. Not verified: fabric content, how well it dries, and the real size (needs a sample).
