@@ -153,4 +153,10 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 
 **Products updated on 27 December 2026, with the owner's approval:** 8 products renamed (section on new titles) with their web addresses unchanged; new descriptions on the de-shedding tool, scratch board and pet bed. Three products set to draft, so shoppers can't see them: "Dog and Cat Pet Grooming Comb", the dual leash and the Truelove comb. The leash's new title and description were not applied, because it is now a draft. The original titles and descriptions of all 11 are in `docs/research-notes/happypet-original-listings-2026-12-27.json`.
 
+**Remaining 5 live descriptions replaced on 27 December 2026, with the owner's approval:** unsupported claims (vet-recommended, pain-free, hypoallergenic, will not fade) removed.
+
+**Found in the product photos:**
+- The 5-pack "combs" are mat cutters with a recessed blade, not combs. The description now says so with a safety note, but the title "Pet Detangling Combs, 5-Pack" (suggested in this audit) is misleading. Suggested: "Pet Mat Cutters, 5-Pack". The product is also in the Grooming collection on the home page.
+- The door sign has a printed typo: "Don't let the them out". Recommend unpublishing.
+
 **Not changed:** prices, search titles and descriptions, and policies.
