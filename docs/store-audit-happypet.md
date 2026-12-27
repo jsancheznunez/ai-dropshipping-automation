@@ -222,3 +222,5 @@ Costs, shipping and delivery are live Zendrop quotes to the US [sourced]. Market
 **Possible three-piece set:** tool, brush M and pocket remover at $49.99 (separately $59.97) leaves $23.88, against $19.15 for the current pair.
 
 **Hooded robe imported on 27 December 2026, at the owner's request:** `gid://shopify/Product/15635125698838`, Zendrop import 71154206, "Hooded Fleece Robe for Small Pets", $22.99 for all 20 variants, no compare-at price. Zendrop created it as active at $29.67 to $31.09, so it was set to draft within minutes and rewritten: new title and description, size guide from the supplier's chart, plain color names ("Army Green" shown as "Olive"), 9 photos after removing 20 duplicates and the size chart image. It waits as a draft for the owner's approval to publish. Not verified: fabric content, how well it dries, and the real size (needs a sample).
+
+**Hooded robe published on 27 December 2026, with the owner's approval,** at $22.99. No sample ordered yet.
