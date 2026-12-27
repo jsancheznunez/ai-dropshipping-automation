@@ -1,6 +1,6 @@
 # HappyPet store audit: thehappypetmarket.com
 
-**Date:** 27 December 2026. **Basis:** public storefront only (home, catalog, cart, contact, policies, all 11 product pages). Shopify admin was not reachable, so sales, traffic, supplier costs, stock and shipping settings are **not** covered. Nothing on the store has been changed.
+**Date:** 27 December 2026. **Basis:** public storefront, plus Shopify admin data added later the same day (section 7). Sections 1 to 6 describe the store **before** the changes listed in section 7.
 
 **Verdict: do not send paid traffic yet.** The store has false trust signals, missing policies, and at least four products priced far above identical or similar items elsewhere.
 
@@ -121,3 +121,32 @@ Uses only facts already in the listings. Check against a sample. Keep existing U
 6. Set up tracking and a review app, then start a small ad test.
 
 Needed from the owner: supplier costs, real delivery times, return window, support email, business address. Have a licensed US attorney check the final policies.
+
+## 7. Admin data and changes made (added 27 December 2026)
+
+- **0 orders; 13 sessions in the last 30 days.** No conversion rate can be read from this yet.
+- **Shipping:** all 11 products use the Zendrop profile, free worldwide. The free-shipping claim is accurate at checkout.
+- **Only the privacy policy exists.** Refund, shipping and terms are still missing.
+- **Stock:** 50,000 per variant on 10 products (supplier placeholder); 83 on the leash. "Low stock" was not true.
+
+Supplier cost recorded in Shopify. Whether it includes shipping and duty is **not confirmed**, so no margin is calculated.
+
+| Product | Cost | Price | Note |
+|---|---|---|---|
+| Dual leash | $26.90 | $84.47 | Cost alone is above Walmart's $19.89 for a similar item: drop |
+| Truelove comb | $6.03 | $40.51 | Similar model retails at $8.00: drop |
+| Scratch board | $4.37 | $91.09 | Market is $20 to $30; viable only if shipping is low |
+| Pet Grooming Comb | $2.05 | $23.78 | Lead candidate |
+| De-shedding brush | $2.10 to $2.29 | $27.60 to $28.20 | Second candidate |
+| 5-pack combs | $7.01 | $43.96 | Not compared |
+| FURminator-style tool | $2.57 to $2.96 | $28.32 to $29.92 | Unpublish (section 1) |
+| DakPets rake | $10.49 | $54.89 | Resale rights not verified |
+| Pet bed | $10.02 / $11.65 | $101.89 / $143.66 | Bulky: check shipping |
+| Door sign | $12.86 | $62.33 | Off focus |
+| Bowl cleaner | $18.71 | $80.70 | Off focus |
+
+**Live now:** a new "Grooming" collection with 4 products, not yet linked from the menu.
+
+**Saved in the Zendrop theme, waiting for the owner to publish:** fake reviews, "LOW STOCK", "SAVE 0%", the "Others" table and the warranty claim removed; placeholder text replaced; "View all" fixed; policy links added to the footer; home page focused on grooming; sticky cart bar appears only after scrolling.
+
+**Not changed:** product titles, descriptions, prices and status; policies.
