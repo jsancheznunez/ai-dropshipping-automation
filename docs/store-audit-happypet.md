@@ -145,8 +145,8 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 | Door sign | $12.86 | $62.33 | Off focus |
 | Bowl cleaner | $18.71 | $80.70 | Off focus |
 
-**Live now:** a new "Grooming" collection with 4 products, not yet linked from the menu.
+**Live now:** a new "Grooming" collection with 4 products, linked from the home page but not the menu.
 
-**Saved in the Zendrop theme, waiting for the owner to publish:** fake reviews, "LOW STOCK", "SAVE 0%", the "Others" table and the warranty claim removed; placeholder text replaced; "View all" fixed; policy links added to the footer; home page focused on grooming; sticky cart bar appears only after scrolling.
+**Published in the Zendrop theme on 27 December 2026, with the owner's approval:** fake reviews, "LOW STOCK", "SAVE 0%", the "Others" table and the warranty claim removed; placeholder text replaced; "View all" fixed; policy links added to the footer; home page focused on grooming; sticky cart bar appears only after scrolling.
 
 **Not changed:** product titles, descriptions, prices and status; policies.
