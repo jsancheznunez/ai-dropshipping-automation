@@ -172,3 +172,24 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 - The listing says "Crafted in Ukraine" and also "Cross Border"; origin not verified.
 
 **Wider finding:** Zendrop lists shipping separately from product cost, so the costs recorded in Shopify (section 7) probably exclude shipping. Check each live product's "Avg shipping cost" before setting prices.
+
+## 9. Zendrop costs and Amazon comparison (27 December 2026)
+
+Source: owner's Zendrop account (US shipping estimates) and Amazon search. Contribution is after product, shipping and card fees (2.9% + $0.30), **before ads and returns**. Duty is not itemized by Zendrop. This replaces the "cost not confirmed" note in section 7.
+
+| Product | Product | Shipping | Delivered cost | Price | Left before ads | Amazon |
+|---|---|---|---|---|---|---|
+| De-shedding tool | $2.05 | $5.62 | $7.67 | $23.78 | $15.12 | Similar $7 to $20 |
+| De-shedding brush M | $2.10 | $6.69 | $8.79 | $27.60 | $17.71 | Similar $5 to $15; FURminator about $35 |
+| Scratch board | $4.37 | $24.64 | $29.01 | $91.09 | $59.14 | Similar mostly $22 to $40 |
+| Pet bed S | $10.02 | $34.10 | $44.12 | $101.89 | $54.52 | Not compared |
+| Pet bed L | $11.65 | $34.10 | $45.75 | $143.66 | $93.44 | Not compared |
+| Mat cutters | $7.01 | $6.99 | $14.00 | $43.96 | $28.39 | Same listing number unavailable |
+| DakPets rake | $10.49 | $6.99 | $17.48 | $54.89 | $35.52 | Same listing number unavailable |
+| Bowl cleaner | $18.71 | $6.99 | $25.70 | $80.70 | $52.36 | Same listing number: $14.99 |
+
+- Current prices are about 3.1x delivered cost, so margins look fine on paper, but several prices are far above what shoppers see elsewhere.
+- The mat cutters, DakPets rake and bowl cleaner come from Zendrop's "Amazon Products" supplier. They may arrive in Amazon-branded packaging. Two of the three show "Currently unavailable" on Amazon although Zendrop says "In stock", so orders may not be fulfillable.
+- Zendrop doesn't accept returns at its warehouse. Returns must go to the owner's own address, or be refunded without return.
+- Processing 1 to 3 business days (up to 5 in peak). China to US 10 to 15 days in one Zendrop article; 8 days average in the account. US suppliers 3 to 5 business days. The shipping policy uses these.
+- Zendrop Pro ($39/month) is on a free trial until 3 January 2027.
