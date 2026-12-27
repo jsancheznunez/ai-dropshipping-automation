@@ -159,4 +159,6 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 - The 5-pack "combs" are mat cutters with a recessed blade, not combs. The description now says so with a safety note, but the title "Pet Detangling Combs, 5-Pack" (suggested in this audit) is misleading. Renamed "Pet Mat Cutters, 5-Pack" on 27 December 2026 with the owner's approval. The product is also in the Grooming collection on the home page.
 - The door sign has a printed typo: "Don't let the them out". Set to draft on 27 December 2026 with the owner's approval, leaving 7 products live.
 
+**Photo section published on 27 December 2026, with the owner's approval:** a scrolling photo strip, "Made for homes with pets" (`sections/photo-strip.liquid`), on every product page, using the store's own product photos. The reference page's "Trusted in 25,000+" wording was not used, because the store has no orders to support it. Replace it with a true customer count once there is one.
+
 **Not changed:** prices, search titles and descriptions, and policies.
