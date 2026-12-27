@@ -149,6 +149,6 @@ Supplier cost recorded in Shopify. Whether it includes shipping and duty is **no
 
 **Published in the Zendrop theme on 27 December 2026, with the owner's approval:** fake reviews, "LOW STOCK", "SAVE 0%", the "Others" table and the warranty claim removed; placeholder text replaced; "View all" fixed; policy links added to the footer; home page focused on grooming.
 
-**Known issue:** the sticky cart bar was set to appear after scrolling, but it never appears. `assets/secondary.js` and `assets/constants.js` in the Zendrop theme both declare `ON_CHANGE_DEBOUNCE_TIMER`, so `secondary.js` does not run (a fault that was there before these changes). The original "always" setting is restored and saved; it needs publishing.
+**Known issue:** the sticky cart bar was set to appear after scrolling, but it never appears. `assets/secondary.js` and `assets/constants.js` in the Zendrop theme both declare `ON_CHANGE_DEBOUNCE_TIMER`, so `secondary.js` does not run (a fault that was there before these changes). The original "always" setting was restored and published on 27 December 2026.
 
 **Not changed:** product titles, descriptions, prices and status; policies.
